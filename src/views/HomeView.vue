@@ -5,7 +5,7 @@ import TheWelcome from '../components/TheWelcome.vue'
 <template>
   <main>
     <TheWelcome />
+    <SButton>这是一个SSY-UI的按钮</SButton>
   </main>
 
-  <SButton>这是一个SSY-UI的按钮</SButton>
 </template>

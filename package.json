@@ -16,8 +16,13 @@
     "lint": "eslint . --fix"
   },
   "dependencies": {
-    "ssy-ui-vite": "^1.7.0",
+    "chalk": "^5.6.2",
+    "download-git-repo": "^3.0.2",
+    "handlebars": "^4.7.8",
+    "inquirer": "^12.10.0",
+    "ora": "^9.0.0",
     "pinia": "^3.0.3",
+    "ssy-ui-vite": "^1.7.0",
     "vue": "^3.5.22",
     "vue-router": "^4.5.1"
   },
